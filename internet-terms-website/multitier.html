@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multitier Architecture — Internet Terminology</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav id="main-nav"></nav>
+
+  <div class="hero">
+    <div class="term-label">10 / 16</div>
+    <h1><span>Multitier Architecture</span></h1>
+    <p class="subtitle">Separating application functions into logical layers</p>
+  </div>
+
+  <div class="content">
+    <img src="images/multitier.svg" alt="multitier diagram" class="term-image" />
+
+    <section><h2>Definition</h2>
+<p><strong>Multitier architecture</strong> (also called n-tier architecture) is a client-server software architecture pattern where an application is divided into multiple distinct layers, each responsible for a specific function. The most common form is <strong>three-tier architecture</strong>.</p>
+<div class="highlight-box">Separating concerns into tiers makes applications more scalable, maintainable, and secure.</div>
+</section>
+<section><h2>The Three Tiers</h2>
+<div class="fact-grid">
+  <div class="fact-card"><div class="label">TIER 1 — PRESENTATION</div><div class="value">The user interface: <a href="browsers.html">web browser</a>, mobile app, or desktop client</div></div>
+  <div class="fact-card"><div class="label">TIER 2 — APPLICATION</div><div class="value">Business logic layer: <a href="servers.html">web server</a>, application server (Node.js, Django, etc.)</div></div>
+  <div class="fact-card"><div class="label">TIER 3 — DATA</div><div class="value">Database server: MySQL, PostgreSQL, MongoDB</div></div>
+</div>
+</section>
+<section><h2>How It Works</h2>
+<ol>
+  <li>User interacts with the <strong>Presentation Tier</strong> (browser/app).</li>
+  <li>Request is sent via <a href="http.html">HTTP</a> to the <strong>Application Tier</strong>.</li>
+  <li>Application server processes business logic and queries the <strong>Data Tier</strong>.</li>
+  <li>Database returns data; application server formats a response.</li>
+  <li>Response is sent back to the browser for display.</li>
+</ol>
+</section>
+<section><h2>Benefits</h2>
+<ul>
+  <li><strong>Scalability</strong>: Each tier can be scaled independently.</li>
+  <li><strong>Security</strong>: Database is not directly exposed to the internet.</li>
+  <li><strong>Maintainability</strong>: Changes to one tier don't necessarily affect others.</li>
+  <li><strong>Flexibility</strong>: Different technologies can be used per tier.</li>
+</ul>
+</section>
+
+
+    <div class="related-terms"><h2>Explore All Terms</h2><div class="terms-grid"><a href="www.html">World Wide Web</a><a href="tcpip.html">TCP/IP</a><a href="browsers.html">Web Browsers</a><a href="servers.html">Web Servers</a><a href="url.html">URLs</a><a href="dns.html">DNS</a><a href="http.html">HTTP</a><a href="intranet.html">Intranet</a><a href="extranet.html">Extranet</a><a href="ftp.html">FTP</a><a href="html.html">HTML</a><a href="web1.html">Web 1.0</a><a href="web2.html">Web 2.0</a><a href="web3.html">Web 3.0</a><a href="web4.html">Web 4.0</a></div></div>
+  </div>
+
+  <footer>STRATHMORE UNIVERSITY &mdash; ICS2 ASSIGNMENT &mdash; INTERNET TERMINOLOGY</footer>
+
+  <script src="nav.js"></script>
+  <script>buildNav('multitier.html');</script>
+</body>
+</html>
