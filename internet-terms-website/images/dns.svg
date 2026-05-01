@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs><linearGradient id="bgd" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a0a00"/><stop offset="100%" stop-color="#080400"/></linearGradient></defs>
+  <rect width="900" height="400" fill="url(#bgd)"/>
+  <!-- Steps left to right -->
+  <!-- Step 1: User -->
+  <rect x="20" y="150" width="110" height="60" rx="6" fill="#1a0800" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="75" y="176" text-anchor="middle" font-size="10" font-family="monospace" fill="#fb923c">YOUR</text>
+  <text x="75" y="190" text-anchor="middle" font-size="10" font-family="monospace" fill="#fb923c">BROWSER</text>
+  <text x="75" y="228" text-anchor="middle" font-size="9" font-family="monospace" fill="#fb923c" opacity="0.6">www.google.com?</text>
+  <!-- Arrow -->
+  <line x1="132" y1="180" x2="168" y2="180" stroke="#fb923c" stroke-width="1.5"/>
+  <polygon points="168,175 178,180 168,185" fill="#fb923c"/>
+  <!-- Step 2: Resolver -->
+  <rect x="180" y="150" width="120" height="60" rx="6" fill="#1a0800" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="240" y="173" text-anchor="middle" font-size="10" font-family="monospace" fill="#fb923c">RECURSIVE</text>
+  <text x="240" y="187" text-anchor="middle" font-size="10" font-family="monospace" fill="#fb923c">RESOLVER</text>
+  <text x="240" y="200" text-anchor="middle" font-size="8" font-family="monospace" fill="#fb923c" opacity="0.6">(Your ISP)</text>
+  <!-- Arrow up to root -->
+  <line x1="240" y1="150" x2="240" y2="100" stroke="#fb923c" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="240" y1="100" x2="450" y2="100" stroke="#fb923c" stroke-width="1" stroke-dasharray="4,3"/>
+  <!-- Root Server -->
+  <rect x="380" y="70" width="140" height="50" rx="6" fill="#1a0800" stroke="#facc15" stroke-width="1.5"/>
+  <text x="450" y="91" text-anchor="middle" font-size="10" font-family="monospace" fill="#facc15">ROOT NAME</text>
+  <text x="450" y="105" text-anchor="middle" font-size="10" font-family="monospace" fill="#facc15">SERVER</text>
+  <!-- Arrow to TLD -->
+  <line x1="522" y1="95" x2="580" y2="95" stroke="#facc15" stroke-width="1" stroke-dasharray="4,3"/>
+  <!-- TLD Server -->
+  <rect x="582" y="70" width="120" height="50" rx="6" fill="#1a0800" stroke="#facc15" stroke-width="1.5"/>
+  <text x="642" y="91" text-anchor="middle" font-size="10" font-family="monospace" fill="#facc15">TLD SERVER</text>
+  <text x="642" y="105" text-anchor="middle" font-size="9" font-family="monospace" fill="#facc15" opacity="0.6">.com / .org</text>
+  <!-- Arrow down to Auth -->
+  <line x1="642" y1="120" x2="642" y2="150" stroke="#facc15" stroke-width="1" stroke-dasharray="4,3"/>
+  <!-- Authoritative -->
+  <rect x="582" y="150" width="120" height="60" rx="6" fill="#1a0800" stroke="#34d399" stroke-width="1.5"/>
+  <text x="642" y="173" text-anchor="middle" font-size="9" font-family="monospace" fill="#34d399">AUTHORITATIVE</text>
+  <text x="642" y="187" text-anchor="middle" font-size="9" font-family="monospace" fill="#34d399">NAME SERVER</text>
+  <text x="642" y="200" text-anchor="middle" font-size="8" font-family="monospace" fill="#34d399" opacity="0.7">142.250.74.46</text>
+  <!-- Return arrow -->
+  <line x1="580" y1="180" x2="302" y2="180" stroke="#34d399" stroke-width="2" stroke-dasharray="6,3"/>
+  <polygon points="302,175 292,180 302,185" fill="#34d399"/>
+  <!-- Arrow 3: to server -->
+  <line x1="133" y1="192" x2="168" y2="192" stroke="#34d399" stroke-width="2"/>
+  <!-- Step 4: Web Server -->
+  <rect x="170" y="270" width="120" height="50" rx="6" fill="#001a00" stroke="#34d399" stroke-width="1.5"/>
+  <text x="230" y="292" text-anchor="middle" font-size="10" font-family="monospace" fill="#34d399">WEB SERVER</text>
+  <text x="230" y="307" text-anchor="middle" font-size="9" font-family="monospace" fill="#34d399" opacity="0.6">Sends the page!</text>
+  <line x1="230" y1="210" x2="230" y2="270" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="450" y="393" text-anchor="middle" font-size="12" font-family="monospace" fill="#fb923c" opacity="0.6" letter-spacing="4">DNS — TRANSLATING DOMAIN NAMES TO IP ADDRESSES</text>
+</svg>

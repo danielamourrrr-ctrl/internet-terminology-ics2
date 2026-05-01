@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Domain Name System — Internet Terminology</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav id="main-nav"></nav>
+
+  <div class="hero">
+    <div class="term-label">06 / 16</div>
+    <h1><span>Domain Name System</span></h1>
+    <p class="subtitle">The Internet's address book</p>
+  </div>
+
+  <div class="content">
+    <img src="images/dns.svg" alt="dns diagram" class="term-image" />
+
+    <section><h2>Definition</h2>
+<p>The <strong>Domain Name System (DNS)</strong> is the Internet's distributed naming system that translates human-readable domain names (like <em>www.google.com</em>) into numerical <a href="tcpip.html">IP addresses</a> (like 142.250.74.46) that computers use to communicate.</p>
+<div class="highlight-box">Without DNS, you would need to memorise the IP address of every website you visit.</div>
+</section>
+<section><h2>How DNS Resolution Works</h2>
+<ol>
+  <li>You type a <a href="url.html">URL</a> into your <a href="browsers.html">browser</a>.</li>
+  <li>Browser checks its local cache for a stored IP.</li>
+  <li>If not cached, query goes to the <strong>Recursive Resolver</strong> (usually your ISP).</li>
+  <li>Resolver queries the <strong>Root Name Server</strong> (.com, .org, etc.).</li>
+  <li>Root server directs to the <strong>TLD (Top-Level Domain) Server</strong>.</li>
+  <li>TLD server points to the <strong>Authoritative Name Server</strong> for that domain.</li>
+  <li>Authoritative server returns the IP address.</li>
+  <li>Browser connects to the <a href="servers.html">web server</a> at that IP.</li>
+</ol>
+</section>
+<section><h2>DNS Record Types</h2>
+<div class="fact-grid">
+  <div class="fact-card"><div class="label">A RECORD</div><div class="value">Maps domain → IPv4 address</div></div>
+  <div class="fact-card"><div class="label">AAAA RECORD</div><div class="value">Maps domain → IPv6 address</div></div>
+  <div class="fact-card"><div class="label">CNAME</div><div class="value">Alias from one name to another</div></div>
+  <div class="fact-card"><div class="label">MX RECORD</div><div class="value">Mail exchange server for domain</div></div>
+</div>
+</section>
+<section><h2>DNS Security</h2>
+<p><strong>DNSSEC (DNS Security Extensions)</strong> adds cryptographic signatures to DNS records to protect against DNS spoofing (cache poisoning) attacks, where malicious actors redirect traffic to fake websites.</p>
+</section>
+
+
+    <div class="related-terms"><h2>Explore All Terms</h2><div class="terms-grid"><a href="www.html">World Wide Web</a><a href="tcpip.html">TCP/IP</a><a href="browsers.html">Web Browsers</a><a href="servers.html">Web Servers</a><a href="url.html">URLs</a><a href="http.html">HTTP</a><a href="intranet.html">Intranet</a><a href="extranet.html">Extranet</a><a href="multitier.html">Multitier Architecture</a><a href="ftp.html">FTP</a><a href="html.html">HTML</a><a href="web1.html">Web 1.0</a><a href="web2.html">Web 2.0</a><a href="web3.html">Web 3.0</a><a href="web4.html">Web 4.0</a></div></div>
+  </div>
+
+  <footer>STRATHMORE UNIVERSITY &mdash; ICS2 ASSIGNMENT &mdash; INTERNET TERMINOLOGY</footer>
+
+  <script src="nav.js"></script>
+  <script>buildNav('dns.html');</script>
+</body>
+</html>
