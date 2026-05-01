@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>URLs — Internet Terminology</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav id="main-nav"></nav>
+
+  <div class="hero">
+    <div class="term-label">05 / 16</div>
+    <h1><span>URLs</span></h1>
+    <p class="subtitle">Uniform Resource Locators — addressing the web</p>
+  </div>
+
+  <div class="content">
+    <img src="images/url.svg" alt="url diagram" class="term-image" />
+
+    <section><h2>Definition</h2>
+<p>A <strong>URL (Uniform Resource Locator)</strong> is a reference or address used to identify and locate a resource on the Internet. Every page, image, video, and file on the web has a unique URL.</p>
+<div class="highlight-box">Example URL: <code style="color:var(--accent)">https://www.example.com:443/page?id=1#section</code></div>
+</section>
+<section><h2>Anatomy of a URL</h2>
+<div class="fact-grid">
+  <div class="fact-card"><div class="label">SCHEME</div><div class="value">https:// — the protocol used</div></div>
+  <div class="fact-card"><div class="label">HOST</div><div class="value">www.example.com — the domain</div></div>
+  <div class="fact-card"><div class="label">PORT</div><div class="value">:443 — optional port number</div></div>
+  <div class="fact-card"><div class="label">PATH</div><div class="value">/page — file location on server</div></div>
+  <div class="fact-card"><div class="label">QUERY</div><div class="value">?id=1 — parameters passed</div></div>
+  <div class="fact-card"><div class="label">FRAGMENT</div><div class="value">#section — anchor on page</div></div>
+</div>
+</section>
+<section><h2>URL vs URI vs URN</h2>
+<ul>
+  <li><strong>URI (Uniform Resource Identifier)</strong>: The broadest category; identifies a resource.</li>
+  <li><strong>URL</strong>: A URI that also specifies how to locate the resource (includes protocol).</li>
+  <li><strong>URN (Uniform Resource Name)</strong>: Identifies a resource by name, without location.</li>
+</ul>
+<p>All URLs are URIs, but not all URIs are URLs.</p>
+</section>
+<section><h2>Related Concepts</h2>
+<p>URLs work alongside <a href="dns.html">DNS</a> (which resolves the domain to an IP address), <a href="http.html">HTTP</a> (the protocol in the scheme), and <a href="servers.html">web servers</a> (which host the resources at the path).</p>
+</section>
+
+
+    <div class="related-terms"><h2>Explore All Terms</h2><div class="terms-grid"><a href="www.html">World Wide Web</a><a href="tcpip.html">TCP/IP</a><a href="browsers.html">Web Browsers</a><a href="servers.html">Web Servers</a><a href="dns.html">DNS</a><a href="http.html">HTTP</a><a href="intranet.html">Intranet</a><a href="extranet.html">Extranet</a><a href="multitier.html">Multitier Architecture</a><a href="ftp.html">FTP</a><a href="html.html">HTML</a><a href="web1.html">Web 1.0</a><a href="web2.html">Web 2.0</a><a href="web3.html">Web 3.0</a><a href="web4.html">Web 4.0</a></div></div>
+  </div>
+
+  <footer>STRATHMORE UNIVERSITY &mdash; ICS2 ASSIGNMENT &mdash; INTERNET TERMINOLOGY</footer>
+
+  <script src="nav.js"></script>
+  <script>buildNav('url.html');</script>
+</body>
+</html>
