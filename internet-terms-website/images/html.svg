@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs><linearGradient id="bghtml" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a0500"/><stop offset="100%" stop-color="#080200"/></linearGradient></defs>
+  <rect width="900" height="400" fill="url(#bghtml)"/>
+  <!-- Code editor look -->
+  <rect x="60" y="40" width="780" height="320" rx="8" fill="#100300" stroke="#f97316" stroke-width="1.5"/>
+  <rect x="60" y="40" width="780" height="36" rx="8" fill="#1a0500" stroke="#f97316" stroke-width="1.5"/>
+  <rect x="60" y="60" width="780" height="16" fill="#1a0500"/>
+  <circle cx="88" cy="58" r="6" fill="#ff5f57"/>
+  <circle cx="108" cy="58" r="6" fill="#ffbd2e"/>
+  <circle cx="128" cy="58" r="6" fill="#28c840"/>
+  <text x="450" y="62" text-anchor="middle" font-size="11" font-family="monospace" fill="#f97316" opacity="0.5">index.html</text>
+  <!-- Line numbers -->
+  <text x="82" y="102" font-size="11" font-family="monospace" fill="#3a2010" text-anchor="end">1</text>
+  <text x="82" y="122" font-size="11" font-family="monospace" fill="#3a2010" text-anchor="end">2</text>
+  <text x="82" y="142" font-size="11" font-family="monospace" fill="#3a2010" text-anchor="end">3</text>
+  <text x="82" y="162" font-size="11" font-family="monospace" fill="#3a2010" text-anchor="end">4</text>
+  <text x="82" y="182" font-size="11" font-family="monospace" fill="#3a2010" text-anchor="end">5</text>
+  <text x="82" y="202" font-size="11" font-family="monospace" fill="#3a2010" text-anchor="end">6</text>
+  <text x="82" y="222" font-size="11" font-family="monospace" fill="#3a2010" text-anchor="end">7</text>
+  <text x="82" y="242" font-size="11" font-family="monospace" fill="#3a2010" text-anchor="end">8</text>
+  <text x="82" y="262" font-size="11" font-family="monospace" fill="#3a2010" text-anchor="end">9</text>
+  <text x="82" y="282" font-size="11" font-family="monospace" fill="#3a2010" text-anchor="end">10</text>
+  <text x="82" y="302" font-size="11" font-family="monospace" fill="#3a2010" text-anchor="end">11</text>
+  <text x="82" y="322" font-size="11" font-family="monospace" fill="#3a2010" text-anchor="end">12</text>
+  <!-- HTML Code -->
+  <text x="95" y="102" font-size="12" font-family="monospace" fill="#6b8a6b">&lt;!DOCTYPE html&gt;</text>
+  <text x="95" y="122" font-size="12" font-family="monospace" fill="#f97316">&lt;</text><text x="102" y="122" font-size="12" font-family="monospace" fill="#fb923c">html</text><text x="142" y="122" font-size="12" font-family="monospace" fill="#f97316"> lang=</text><text x="214" y="122" font-size="12" font-family="monospace" fill="#86efac">"en"</text><text x="254" y="122" font-size="12" font-family="monospace" fill="#f97316">&gt;</text>
+  <text x="95" y="142" font-size="12" font-family="monospace" fill="#f97316">  &lt;</text><text x="122" y="142" font-size="12" font-family="monospace" fill="#fb923c">head</text><text x="170" y="142" font-size="12" font-family="monospace" fill="#f97316">&gt;</text>
+  <text x="95" y="162" font-size="12" font-family="monospace" fill="#f97316">    &lt;</text><text x="130" y="162" font-size="12" font-family="monospace" fill="#fb923c">title</text><text x="186" y="162" font-size="12" font-family="monospace" fill="#f97316">&gt;</text><text x="194" y="162" font-size="12" font-family="monospace" fill="#e5e7eb">My Page</text><text x="262" y="162" font-size="12" font-family="monospace" fill="#f97316">&lt;/</text><text x="286" y="162" font-size="12" font-family="monospace" fill="#fb923c">title</text><text x="342" y="162" font-size="12" font-family="monospace" fill="#f97316">&gt;</text>
+  <text x="95" y="182" font-size="12" font-family="monospace" fill="#f97316">  &lt;/</text><text x="130" y="182" font-size="12" font-family="monospace" fill="#fb923c">head</text><text x="178" y="182" font-size="12" font-family="monospace" fill="#f97316">&gt;</text>
+  <text x="95" y="202" font-size="12" font-family="monospace" fill="#f97316">  &lt;</text><text x="122" y="202" font-size="12" font-family="monospace" fill="#fb923c">body</text><text x="170" y="202" font-size="12" font-family="monospace" fill="#f97316">&gt;</text>
+  <text x="95" y="222" font-size="12" font-family="monospace" fill="#f97316">    &lt;</text><text x="130" y="222" font-size="12" font-family="monospace" fill="#fb923c">h1</text><text x="158" y="222" font-size="12" font-family="monospace" fill="#f97316">&gt;</text><text x="166" y="222" font-size="12" font-family="monospace" fill="#e5e7eb">Hello, World!</text><text x="326" y="222" font-size="12" font-family="monospace" fill="#f97316">&lt;/</text><text x="350" y="222" font-size="12" font-family="monospace" fill="#fb923c">h1</text><text x="378" y="222" font-size="12" font-family="monospace" fill="#f97316">&gt;</text>
+  <text x="95" y="242" font-size="12" font-family="monospace" fill="#f97316">    &lt;</text><text x="130" y="242" font-size="12" font-family="monospace" fill="#fb923c">p</text><text x="146" y="242" font-size="12" font-family="monospace" fill="#f97316">&gt;</text><text x="154" y="242" font-size="12" font-family="monospace" fill="#e5e7eb">Welcome to my website.</text><text x="390" y="242" font-size="12" font-family="monospace" fill="#f97316">&lt;/</text><text x="414" y="242" font-size="12" font-family="monospace" fill="#fb923c">p</text><text x="430" y="242" font-size="12" font-family="monospace" fill="#f97316">&gt;</text>
+  <text x="95" y="262" font-size="12" font-family="monospace" fill="#f97316">    &lt;</text><text x="130" y="262" font-size="12" font-family="monospace" fill="#fb923c">a</text><text x="146" y="262" font-size="12" font-family="monospace" fill="#f97316"> href=</text><text x="210" y="262" font-size="12" font-family="monospace" fill="#86efac">"about.html"</text><text x="330" y="262" font-size="12" font-family="monospace" fill="#f97316">&gt;</text><text x="338" y="262" font-size="12" font-family="monospace" fill="#60a5fa">About</text><text x="386" y="262" font-size="12" font-family="monospace" fill="#f97316">&lt;/</text><text x="410" y="262" font-size="12" font-family="monospace" fill="#fb923c">a</text><text x="426" y="262" font-size="12" font-family="monospace" fill="#f97316">&gt;</text>
+  <text x="95" y="282" font-size="12" font-family="monospace" fill="#f97316">  &lt;/</text><text x="130" y="282" font-size="12" font-family="monospace" fill="#fb923c">body</text><text x="178" y="282" font-size="12" font-family="monospace" fill="#f97316">&gt;</text>
+  <text x="95" y="302" font-size="12" font-family="monospace" fill="#f97316">&lt;/</text><text x="119" y="302" font-size="12" font-family="monospace" fill="#fb923c">html</text><text x="167" y="302" font-size="12" font-family="monospace" fill="#f97316">&gt;</text>
+</svg>
