@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs><linearGradient id="bgh" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0d001a"/><stop offset="100%" stop-color="#050008"/></linearGradient></defs>
+  <rect width="900" height="400" fill="url(#bgh)"/>
+  <!-- Client box -->
+  <rect x="60" y="80" width="160" height="220" rx="8" fill="#0a0015" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="140" y="106" text-anchor="middle" font-size="12" font-family="monospace" fill="#a78bfa">CLIENT</text>
+  <text x="140" y="122" text-anchor="middle" font-size="10" font-family="monospace" fill="#6b5a80">(Browser)</text>
+  <!-- Request box in client -->
+  <rect x="75" y="140" width="130" height="70" rx="4" fill="#150025" stroke="#a78bfa" stroke-width="0.8"/>
+  <text x="140" y="158" text-anchor="middle" font-size="9" font-family="monospace" fill="#c4b5fd">GET /index.html</text>
+  <text x="140" y="172" text-anchor="middle" font-size="9" font-family="monospace" fill="#8060a0">HTTP/1.1</text>
+  <text x="140" y="186" text-anchor="middle" font-size="9" font-family="monospace" fill="#8060a0">Host: example.com</text>
+  <text x="140" y="200" text-anchor="middle" font-size="9" font-family="monospace" fill="#8060a0">Accept: text/html</text>
+  <!-- Server box -->
+  <rect x="680" y="80" width="160" height="220" rx="8" fill="#0a0015" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="760" y="106" text-anchor="middle" font-size="12" font-family="monospace" fill="#a78bfa">SERVER</text>
+  <!-- Response box in server -->
+  <rect x="695" y="140" width="130" height="90" rx="4" fill="#150025" stroke="#34d399" stroke-width="0.8"/>
+  <text x="760" y="158" text-anchor="middle" font-size="9" font-family="monospace" fill="#34d399">HTTP/1.1 200 OK</text>
+  <text x="760" y="172" text-anchor="middle" font-size="9" font-family="monospace" fill="#6b8a6b">Content-Type:</text>
+  <text x="760" y="186" text-anchor="middle" font-size="9" font-family="monospace" fill="#6b8a6b">text/html</text>
+  <text x="760" y="200" text-anchor="middle" font-size="9" font-family="monospace" fill="#6b8a6b">&lt;html&gt;...&lt;/html&gt;</text>
+  <!-- Arrows -->
+  <line x1="222" y1="160" x2="678" y2="160" stroke="#a78bfa" stroke-width="2"/>
+  <polygon points="678,155 690,160 678,165" fill="#a78bfa"/>
+  <text x="450" y="152" text-anchor="middle" font-size="11" font-family="monospace" fill="#a78bfa">HTTP REQUEST →</text>
+  <line x1="678" y1="230" x2="222" y2="230" stroke="#34d399" stroke-width="2"/>
+  <polygon points="222,225 210,230 222,235" fill="#34d399"/>
+  <text x="450" y="222" text-anchor="middle" font-size="11" font-family="monospace" fill="#34d399">← HTTP RESPONSE</text>
+  <!-- Status codes -->
+  <text x="450" y="320" text-anchor="middle" font-size="11" font-family="monospace" fill="#a78bfa" opacity="0.6">200 OK · 301 Redirect · 404 Not Found · 500 Server Error</text>
+  <text x="450" y="393" text-anchor="middle" font-size="12" font-family="monospace" fill="#a78bfa" opacity="0.6" letter-spacing="4">HTTP — THE PROTOCOL OF THE WORLD WIDE WEB</text>
+</svg>
