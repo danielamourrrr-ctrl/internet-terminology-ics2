@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs><linearGradient id="bgw1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0a0a1a"/><stop offset="100%" stop-color="#040408"/></linearGradient></defs>
+  <rect width="900" height="400" fill="url(#bgw1)"/>
+  <!-- Old monitor shape -->
+  <rect x="200" y="40" width="500" height="300" rx="12" fill="#0a0a12" stroke="#6366f1" stroke-width="2"/>
+  <rect x="215" y="55" width="470" height="240" rx="4" fill="#f0f0e8"/>
+  <!-- Old style webpage content -->
+  <rect x="215" y="55" width="470" height="25" fill="#000080"/>
+  <text x="450" y="73" text-anchor="middle" font-size="11" font-family="monospace" fill="white">Welcome to My Homepage!</text>
+  <!-- Page content -->
+  <text x="230" y="100" font-size="14" font-family="serif" fill="#000080" font-weight="bold">Welcome to MyPage.com</text>
+  <line x1="230" y1="106" x2="670" y2="106" stroke="#000080" stroke-width="2"/>
+  <text x="230" y="122" font-size="10" font-family="serif" fill="#000000">Last updated: March 1998</text>
+  <text x="230" y="142" font-size="11" font-family="serif" fill="#000080" text-decoration="underline">• About Me</text>
+  <text x="230" y="158" font-size="11" font-family="serif" fill="#000080" text-decoration="underline">• My Favourite Links</text>
+  <text x="230" y="174" font-size="11" font-family="serif" fill="#000080" text-decoration="underline">• Contact Me</text>
+  <text x="230" y="200" font-size="10" font-family="serif" fill="#333">Hi! My name is Bob. This is my personal website.</text>
+  <text x="230" y="215" font-size="10" font-family="serif" fill="#333">I like cats and the Internet. Under construction!</text>
+  <rect x="460" y="130" width="200" height="130" rx="2" fill="#cccccc" stroke="#999999" stroke-width="1"/>
+  <text x="560" y="202" text-anchor="middle" font-size="11" font-family="serif" fill="#666">[IMAGE]</text>
+  <text x="560" y="218" text-anchor="middle" font-size="9" font-family="serif" fill="#666">Under Construction</text>
+  <!-- Monitor base -->
+  <rect x="370" y="340" width="160" height="20" rx="4" fill="#0a0a12" stroke="#6366f1" stroke-width="1"/>
+  <rect x="410" y="360" width="80" height="12" rx="2" fill="#0a0a12" stroke="#6366f1" stroke-width="1"/>
+  <text x="450" y="393" text-anchor="middle" font-size="12" font-family="monospace" fill="#6366f1" opacity="0.6" letter-spacing="4">WEB 1.0 — READ-ONLY STATIC WEB (1991–2004)</text>
+</svg>
