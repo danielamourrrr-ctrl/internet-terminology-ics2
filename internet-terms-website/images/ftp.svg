@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs><linearGradient id="bgf" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a1500"/><stop offset="100%" stop-color="#080600"/></linearGradient></defs>
+  <rect width="900" height="400" fill="url(#bgf)"/>
+  <!-- Client -->
+  <rect x="60" y="120" width="200" height="140" rx="8" fill="#120f00" stroke="#eab308" stroke-width="1.5"/>
+  <text x="160" y="148" text-anchor="middle" font-size="12" font-family="monospace" fill="#eab308">FTP CLIENT</text>
+  <rect x="80" y="162" width="160" height="26" rx="4" fill="#1a1400" stroke="#eab308" stroke-width="0.8"/>
+  <text x="160" y="179" text-anchor="middle" font-size="9" font-family="monospace" fill="#eab308">📁 documents/</text>
+  <rect x="80" y="196" width="160" height="26" rx="4" fill="#1a1400" stroke="#eab308" stroke-width="0.8"/>
+  <text x="160" y="213" text-anchor="middle" font-size="9" font-family="monospace" fill="#eab308">📄 report.pdf</text>
+  <rect x="80" y="228" width="160" height="26" rx="4" fill="#1a1400" stroke="#eab308" stroke-width="0.8"/>
+  <text x="160" y="245" text-anchor="middle" font-size="9" font-family="monospace" fill="#eab308">🖼 image.png</text>
+  <!-- FTP Server -->
+  <rect x="640" y="120" width="200" height="140" rx="8" fill="#120f00" stroke="#eab308" stroke-width="1.5"/>
+  <text x="740" y="148" text-anchor="middle" font-size="12" font-family="monospace" fill="#eab308">FTP SERVER</text>
+  <rect x="660" y="162" width="160" height="26" rx="4" fill="#1a1400" stroke="#eab308" stroke-width="0.8"/>
+  <text x="740" y="179" text-anchor="middle" font-size="9" font-family="monospace" fill="#eab308">📁 public_html/</text>
+  <rect x="660" y="196" width="160" height="26" rx="4" fill="#1a1400" stroke="#eab308" stroke-width="0.8"/>
+  <text x="740" y="213" text-anchor="middle" font-size="9" font-family="monospace" fill="#eab308">📄 index.html</text>
+  <rect x="660" y="228" width="160" height="26" rx="4" fill="#1a1400" stroke="#eab308" stroke-width="0.8"/>
+  <text x="740" y="245" text-anchor="middle" font-size="9" font-family="monospace" fill="#eab308">📁 uploads/</text>
+  <!-- Control channel -->
+  <line x1="262" y1="155" x2="638" y2="155" stroke="#eab308" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="450" y="148" text-anchor="middle" font-size="10" font-family="monospace" fill="#eab308">Control Channel (Port 21)</text>
+  <polygon points="638,150 650,155 638,160" fill="#eab308"/>
+  <!-- Data channel upload -->
+  <line x1="262" y1="190" x2="638" y2="190" stroke="#34d399" stroke-width="2"/>
+  <polygon points="638,185 650,190 638,195" fill="#34d399"/>
+  <text x="450" y="183" text-anchor="middle" font-size="10" font-family="monospace" fill="#34d399">UPLOAD ↑  Data Channel (Port 20)</text>
+  <!-- Data channel download -->
+  <line x1="638" y1="230" x2="262" y2="230" stroke="#f472b6" stroke-width="2"/>
+  <polygon points="262,225 250,230 262,235" fill="#f472b6"/>
+  <text x="450" y="223" text-anchor="middle" font-size="10" font-family="monospace" fill="#f472b6">DOWNLOAD ↓</text>
+  <text x="450" y="393" text-anchor="middle" font-size="12" font-family="monospace" fill="#eab308" opacity="0.6" letter-spacing="4">FTP — FILE TRANSFER PROTOCOL</text>
+</svg>

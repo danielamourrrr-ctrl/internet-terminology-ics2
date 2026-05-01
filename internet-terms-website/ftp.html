@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>File Transfer Protocol — Internet Terminology</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav id="main-nav"></nav>
+
+  <div class="hero">
+    <div class="term-label">11 / 16</div>
+    <h1><span>File Transfer Protocol</span></h1>
+    <p class="subtitle">The standard protocol for transferring files</p>
+  </div>
+
+  <div class="content">
+    <img src="images/ftp.svg" alt="ftp diagram" class="term-image" />
+
+    <section><h2>Definition</h2>
+<p><strong>FTP (File Transfer Protocol)</strong> is a standard network protocol used to transfer files between a client and a <a href="servers.html">server</a> over a <a href="tcpip.html">TCP/IP</a>-based network like the Internet. Developed in the 1970s, it is one of the earliest Internet protocols still in use.</p>
+<div class="highlight-box">FTP operates on two channels: a <strong>control channel</strong> (port 21) for commands, and a <strong>data channel</strong> (port 20) for file transfers.</div>
+</section>
+<section><h2>How FTP Works</h2>
+<ol>
+  <li>Client connects to the FTP server on port 21 (control connection).</li>
+  <li>Client authenticates with username and password.</li>
+  <li>Client sends commands (list files, upload, download).</li>
+  <li>Server opens a separate data connection (port 20) for file transfer.</li>
+  <li>File is transferred; connection can be closed or maintained.</li>
+</ol>
+</section>
+<section><h2>FTP Modes</h2>
+<div class="fact-grid">
+  <div class="fact-card"><div class="label">ACTIVE MODE</div><div class="value">Server initiates the data connection back to client</div></div>
+  <div class="fact-card"><div class="label">PASSIVE MODE</div><div class="value">Client initiates both connections (firewall-friendly)</div></div>
+</div>
+</section>
+<section><h2>FTP Variants</h2>
+<ul>
+  <li><strong>FTPS (FTP Secure)</strong>: FTP with SSL/TLS encryption.</li>
+  <li><strong>SFTP (SSH File Transfer Protocol)</strong>: File transfer over SSH (not related to FTP but similar purpose).</li>
+  <li><strong>TFTP (Trivial FTP)</strong>: A simplified version using UDP, used in local networks.</li>
+</ul>
+<p>Modern alternatives include HTTPS file uploads, cloud storage (Google Drive, Dropbox), and SCP.</p>
+</section>
+
+
+    <div class="related-terms"><h2>Explore All Terms</h2><div class="terms-grid"><a href="www.html">World Wide Web</a><a href="tcpip.html">TCP/IP</a><a href="browsers.html">Web Browsers</a><a href="servers.html">Web Servers</a><a href="url.html">URLs</a><a href="dns.html">DNS</a><a href="http.html">HTTP</a><a href="intranet.html">Intranet</a><a href="extranet.html">Extranet</a><a href="multitier.html">Multitier Architecture</a><a href="html.html">HTML</a><a href="web1.html">Web 1.0</a><a href="web2.html">Web 2.0</a><a href="web3.html">Web 3.0</a><a href="web4.html">Web 4.0</a></div></div>
+  </div>
+
+  <footer>STRATHMORE UNIVERSITY &mdash; ICS2 ASSIGNMENT &mdash; INTERNET TERMINOLOGY</footer>
+
+  <script src="nav.js"></script>
+  <script>buildNav('ftp.html');</script>
+</body>
+</html>
