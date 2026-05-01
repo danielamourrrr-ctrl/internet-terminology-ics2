@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs>
+    <radialGradient id="bgw4" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#001a15"/>
+      <stop offset="100%" stop-color="#000805"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="400" fill="url(#bgw4)"/>
+  <!-- Central AI brain -->
+  <ellipse cx="450" cy="185" rx="70" ry="55" fill="#001a10" stroke="#34d399" stroke-width="2"/>
+  <text x="450" y="180" text-anchor="middle" font-size="13" font-family="monospace" fill="#34d399">AI</text>
+  <text x="450" y="197" text-anchor="middle" font-size="11" font-family="monospace" fill="#34d399">BRAIN</text>
+  <!-- Connected devices -->
+  <rect x="30" y="50" width="110" height="50" rx="6" fill="#001208" stroke="#34d399" stroke-width="1"/>
+  <text x="85" y="72" text-anchor="middle" font-size="9" font-family="monospace" fill="#34d399">SMART HOME</text>
+  <text x="85" y="87" text-anchor="middle" font-size="8" font-family="monospace" fill="#34d399" opacity="0.7">IoT Devices</text>
+  <rect x="30" y="160" width="110" height="50" rx="6" fill="#001208" stroke="#34d399" stroke-width="1"/>
+  <text x="85" y="182" text-anchor="middle" font-size="9" font-family="monospace" fill="#34d399">WEARABLES</text>
+  <text x="85" y="197" text-anchor="middle" font-size="8" font-family="monospace" fill="#34d399" opacity="0.7">AR Glasses</text>
+  <rect x="30" y="270" width="110" height="50" rx="6" fill="#001208" stroke="#34d399" stroke-width="1"/>
+  <text x="85" y="292" text-anchor="middle" font-size="9" font-family="monospace" fill="#34d399">SMART CITY</text>
+  <text x="85" y="307" text-anchor="middle" font-size="8" font-family="monospace" fill="#34d399" opacity="0.7">Sensors</text>
+  <rect x="760" y="50" width="110" height="50" rx="6" fill="#001208" stroke="#34d399" stroke-width="1"/>
+  <text x="815" y="72" text-anchor="middle" font-size="9" font-family="monospace" fill="#34d399">AUTONOMOUS</text>
+  <text x="815" y="87" text-anchor="middle" font-size="8" font-family="monospace" fill="#34d399" opacity="0.7">Vehicles</text>
+  <rect x="760" y="160" width="110" height="50" rx="6" fill="#001208" stroke="#34d399" stroke-width="1"/>
+  <text x="815" y="182" text-anchor="middle" font-size="9" font-family="monospace" fill="#34d399">BRAIN-PC</text>
+  <text x="815" y="197" text-anchor="middle" font-size="8" font-family="monospace" fill="#34d399" opacity="0.7">Interface (BCI)</text>
+  <rect x="760" y="270" width="110" height="50" rx="6" fill="#001208" stroke="#34d399" stroke-width="1"/>
+  <text x="815" y="292" text-anchor="middle" font-size="9" font-family="monospace" fill="#34d399">METAVERSE</text>
+  <text x="815" y="307" text-anchor="middle" font-size="8" font-family="monospace" fill="#34d399" opacity="0.7">VR / AR</text>
+  <!-- Top/Bottom nodes -->
+  <rect x="340" y="30" width="220" height="50" rx="6" fill="#001208" stroke="#34d399" stroke-width="1"/>
+  <text x="450" y="52" text-anchor="middle" font-size="9" font-family="monospace" fill="#34d399">AMBIENT INTELLIGENCE</text>
+  <text x="450" y="67" text-anchor="middle" font-size="8" font-family="monospace" fill="#34d399" opacity="0.7">Environment responds to humans</text>
+  <rect x="340" y="310" width="220" height="50" rx="6" fill="#001208" stroke="#34d399" stroke-width="1"/>
+  <text x="450" y="332" text-anchor="middle" font-size="9" font-family="monospace" fill="#34d399">PREDICTIVE AI</text>
+  <text x="450" y="347" text-anchor="middle" font-size="8" font-family="monospace" fill="#34d399" opacity="0.7">Anticipates user needs</text>
+  <!-- Connection lines -->
+  <line x1="142" y1="75" x2="382" y2="165" stroke="#34d399" stroke-width="1" opacity="0.4"/>
+  <line x1="142" y1="185" x2="380" y2="185" stroke="#34d399" stroke-width="1" opacity="0.4"/>
+  <line x1="142" y1="295" x2="382" y2="205" stroke="#34d399" stroke-width="1" opacity="0.4"/>
+  <line x1="758" y1="75" x2="518" y2="165" stroke="#34d399" stroke-width="1" opacity="0.4"/>
+  <line x1="758" y1="185" x2="520" y2="185" stroke="#34d399" stroke-width="1" opacity="0.4"/>
+  <line x1="758" y1="295" x2="518" y2="205" stroke="#34d399" stroke-width="1" opacity="0.4"/>
+  <line x1="450" y1="80" x2="450" y2="130" stroke="#34d399" stroke-width="1" opacity="0.4"/>
+  <line x1="450" y1="240" x2="450" y2="310" stroke="#34d399" stroke-width="1" opacity="0.4"/>
+  <text x="450" y="393" text-anchor="middle" font-size="12" font-family="monospace" fill="#34d399" opacity="0.6" letter-spacing="4">WEB 4.0 — SYMBIOTIC INTELLIGENT WEB</text>
+</svg>
