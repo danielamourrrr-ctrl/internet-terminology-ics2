@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs><linearGradient id="bgw3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#10001a"/><stop offset="100%" stop-color="#050008"/></linearGradient></defs>
+  <rect width="900" height="400" fill="url(#bgw3)"/>
+  <!-- Blockchain chain -->
+  <rect x="40" y="155" width="130" height="70" rx="6" fill="#150025" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="105" y="178" text-anchor="middle" font-size="9" font-family="monospace" fill="#c084fc">BLOCK #001</text>
+  <text x="105" y="194" text-anchor="middle" font-size="8" font-family="monospace" fill="#9060c0">Hash: 0x3f2a...</text>
+  <text x="105" y="210" text-anchor="middle" font-size="8" font-family="monospace" fill="#9060c0">Data: TX_001</text>
+  <line x1="172" y1="190" x2="208" y2="190" stroke="#c084fc" stroke-width="2"/>
+  <polygon points="208,185 220,190 208,195" fill="#c084fc"/>
+  <rect x="220" y="155" width="130" height="70" rx="6" fill="#150025" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="285" y="178" text-anchor="middle" font-size="9" font-family="monospace" fill="#c084fc">BLOCK #002</text>
+  <text x="285" y="194" text-anchor="middle" font-size="8" font-family="monospace" fill="#9060c0">Hash: 0x8b1c...</text>
+  <text x="285" y="210" text-anchor="middle" font-size="8" font-family="monospace" fill="#9060c0">Prev: 0x3f2a...</text>
+  <line x1="352" y1="190" x2="388" y2="190" stroke="#c084fc" stroke-width="2"/>
+  <polygon points="388,185 400,190 388,195" fill="#c084fc"/>
+  <rect x="400" y="155" width="130" height="70" rx="6" fill="#150025" stroke="#c084fc" stroke-width="2"/>
+  <text x="465" y="178" text-anchor="middle" font-size="9" font-family="monospace" fill="#c084fc">BLOCK #003</text>
+  <text x="465" y="194" text-anchor="middle" font-size="8" font-family="monospace" fill="#9060c0">Hash: 0x9e4d...</text>
+  <text x="465" y="210" text-anchor="middle" font-size="8" font-family="monospace" fill="#9060c0">SmartContract</text>
+  <line x1="532" y1="190" x2="568" y2="190" stroke="#c084fc" stroke-width="2"/>
+  <polygon points="568,185 580,190 568,195" fill="#c084fc"/>
+  <rect x="580" y="155" width="130" height="70" rx="6" fill="#150025" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="645" y="178" text-anchor="middle" font-size="9" font-family="monospace" fill="#c084fc">BLOCK #004</text>
+  <text x="645" y="194" text-anchor="middle" font-size="8" font-family="monospace" fill="#9060c0">Hash: 0xf12e...</text>
+  <text x="645" y="210" text-anchor="middle" font-size="8" font-family="monospace" fill="#9060c0">NFT Token</text>
+  <line x1="712" y1="190" x2="748" y2="190" stroke="#c084fc" stroke-width="2"/>
+  <polygon points="748,185 760,190 748,195" fill="#c084fc"/>
+  <rect x="760" y="155" width="100" height="70" rx="6" fill="#150025" stroke="#c084fc" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="810" y="185" text-anchor="middle" font-size="9" font-family="monospace" fill="#c084fc">NEXT...</text>
+  <!-- Features -->
+  <rect x="60" y="280" width="160" height="50" rx="6" fill="#0f0018" stroke="#c084fc" stroke-width="1"/>
+  <text x="140" y="302" text-anchor="middle" font-size="10" font-family="monospace" fill="#c084fc">DECENTRALISED</text>
+  <text x="140" y="318" text-anchor="middle" font-size="9" font-family="monospace" fill="#9060c0">No single owner</text>
+  <rect x="260" y="280" width="160" height="50" rx="6" fill="#0f0018" stroke="#c084fc" stroke-width="1"/>
+  <text x="340" y="302" text-anchor="middle" font-size="10" font-family="monospace" fill="#c084fc">USER OWNED</text>
+  <text x="340" y="318" text-anchor="middle" font-size="9" font-family="monospace" fill="#9060c0">NFTs &amp; Wallets</text>
+  <rect x="460" y="280" width="160" height="50" rx="6" fill="#0f0018" stroke="#c084fc" stroke-width="1"/>
+  <text x="540" y="302" text-anchor="middle" font-size="10" font-family="monospace" fill="#c084fc">TRUSTLESS</text>
+  <text x="540" y="318" text-anchor="middle" font-size="9" font-family="monospace" fill="#9060c0">Smart Contracts</text>
+  <rect x="660" y="280" width="180" height="50" rx="6" fill="#0f0018" stroke="#c084fc" stroke-width="1"/>
+  <text x="750" y="302" text-anchor="middle" font-size="10" font-family="monospace" fill="#c084fc">PERMISSIONLESS</text>
+  <text x="750" y="318" text-anchor="middle" font-size="9" font-family="monospace" fill="#9060c0">Open to everyone</text>
+  <text x="450" y="393" text-anchor="middle" font-size="12" font-family="monospace" fill="#c084fc" opacity="0.6" letter-spacing="4">WEB 3.0 — DECENTRALISED BLOCKCHAIN WEB</text>
+</svg>
