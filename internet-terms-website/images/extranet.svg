@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs><linearGradient id="bge" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a0010"/><stop offset="100%" stop-color="#080005"/></linearGradient></defs>
+  <rect width="900" height="400" fill="url(#bge)"/>
+  <!-- Company A -->
+  <rect x="30" y="80" width="250" height="200" rx="8" fill="#120008" stroke="#f472b6" stroke-width="1.5"/>
+  <text x="155" y="104" text-anchor="middle" font-size="11" font-family="monospace" fill="#f472b6">COMPANY A</text>
+  <text x="155" y="118" text-anchor="middle" font-size="9" font-family="monospace" fill="#f472b6" opacity="0.6">(INTRANET)</text>
+  <rect x="70" y="135" width="130" height="40" rx="4" fill="#1a000f" stroke="#f472b6" stroke-width="0.8"/>
+  <text x="135" y="153" text-anchor="middle" font-size="9" font-family="monospace" fill="#f472b6">Internal Server</text>
+  <rect x="70" y="190" width="130" height="40" rx="4" fill="#1a000f" stroke="#f472b6" stroke-width="0.8"/>
+  <text x="135" y="208" text-anchor="middle" font-size="9" font-family="monospace" fill="#f472b6">Employee Portal</text>
+  <!-- Extranet zone -->
+  <rect x="320" y="60" width="260" height="260" rx="10" fill="#180012" stroke="#c084fc" stroke-width="2"/>
+  <text x="450" y="88" text-anchor="middle" font-size="12" font-family="monospace" fill="#c084fc">EXTRANET ZONE</text>
+  <rect x="360" y="110" width="180" height="50" rx="6" fill="#0f0018" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="450" y="133" text-anchor="middle" font-size="10" font-family="monospace" fill="#c084fc">Shared Portal</text>
+  <text x="450" y="150" text-anchor="middle" font-size="9" font-family="monospace" fill="#c084fc" opacity="0.6">(VPN Protected)</text>
+  <rect x="360" y="180" width="180" height="50" rx="6" fill="#0f0018" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="450" y="203" text-anchor="middle" font-size="10" font-family="monospace" fill="#c084fc">🔒 Auth Required</text>
+  <rect x="360" y="250" width="180" height="40" rx="6" fill="#0f0018" stroke="#c084fc" stroke-width="1"/>
+  <text x="450" y="275" text-anchor="middle" font-size="9" font-family="monospace" fill="#c084fc" opacity="0.7">Shared Documents</text>
+  <!-- External Partners -->
+  <rect x="620" y="80" width="250" height="200" rx="8" fill="#120008" stroke="#f472b6" stroke-width="1.5"/>
+  <text x="745" y="104" text-anchor="middle" font-size="11" font-family="monospace" fill="#f472b6">SUPPLIERS /</text>
+  <text x="745" y="118" text-anchor="middle" font-size="11" font-family="monospace" fill="#f472b6">PARTNERS</text>
+  <rect x="660" y="135" width="130" height="40" rx="4" fill="#1a000f" stroke="#f472b6" stroke-width="0.8"/>
+  <text x="725" y="158" text-anchor="middle" font-size="9" font-family="monospace" fill="#f472b6">External User</text>
+  <!-- Arrows -->
+  <line x1="282" y1="175" x2="320" y2="175" stroke="#c084fc" stroke-width="2"/>
+  <polygon points="320,170 330,175 320,180" fill="#c084fc"/>
+  <line x1="580" y1="175" x2="618" y2="175" stroke="#c084fc" stroke-width="2"/>
+  <polygon points="618,170 628,175 618,180" fill="#c084fc"/>
+  <text x="450" y="393" text-anchor="middle" font-size="12" font-family="monospace" fill="#f472b6" opacity="0.6" letter-spacing="4">EXTRANET — CONTROLLED EXTERNAL ACCESS</text>
+</svg>
