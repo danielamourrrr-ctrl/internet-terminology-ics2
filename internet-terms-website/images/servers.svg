@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs><linearGradient id="bgs" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a1000"/><stop offset="100%" stop-color="#080600"/></linearGradient></defs>
+  <rect width="900" height="400" fill="url(#bgs)"/>
+  <!-- Server rack units -->
+  <rect x="320" y="30" width="260" height="45" rx="4" fill="#1a1000" stroke="#f59e0b" stroke-width="1.5"/>
+  <circle cx="345" cy="52" r="5" fill="#10b981"/><rect x="360" y="45" width="160" height="6" rx="3" fill="#2a1e00"/><rect x="360" y="55" width="120" height="6" rx="3" fill="#2a1e00"/>
+  <rect x="320" y="85" width="260" height="45" rx="4" fill="#1a1000" stroke="#f59e0b" stroke-width="1.5"/>
+  <circle cx="345" cy="107" r="5" fill="#10b981"/><rect x="360" y="100" width="160" height="6" rx="3" fill="#2a1e00"/><rect x="360" y="110" width="140" height="6" rx="3" fill="#2a1e00"/>
+  <rect x="320" y="140" width="260" height="45" rx="4" fill="#1a1000" stroke="#f59e0b" stroke-width="1.5"/>
+  <circle cx="345" cy="162" r="5" fill="#f59e0b"/><rect x="360" y="155" width="160" height="6" rx="3" fill="#2a1e00"/><rect x="360" y="165" width="100" height="6" rx="3" fill="#2a1e00"/>
+  <!-- Label -->
+  <text x="450" y="218" text-anchor="middle" font-size="11" font-family="monospace" fill="#f59e0b" opacity="0.7">WEB SERVER — APACHE / NGINX / IIS</text>
+  <!-- Client side -->
+  <rect x="60" y="160" width="120" height="80" rx="8" fill="#120e00" stroke="#f59e0b" stroke-width="1"/>
+  <text x="120" y="196" text-anchor="middle" font-size="10" font-family="monospace" fill="#f59e0b">CLIENT</text>
+  <text x="120" y="212" text-anchor="middle" font-size="9" font-family="monospace" fill="#6b5a00">Browser</text>
+  <!-- Arrows -->
+  <line x1="182" y1="195" x2="318" y2="115" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="240" y="148" font-size="9" font-family="monospace" fill="#f59e0b" opacity="0.8">HTTP Request</text>
+  <line x1="318" y1="130" x2="182" y2="210" stroke="#10b981" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="218" y="190" font-size="9" font-family="monospace" fill="#10b981" opacity="0.8">HTML Response</text>
+  <!-- Right side -->
+  <rect x="720" y="160" width="120" height="80" rx="8" fill="#120e00" stroke="#f59e0b" stroke-width="1"/>
+  <text x="780" y="196" text-anchor="middle" font-size="10" font-family="monospace" fill="#f59e0b">DATABASE</text>
+  <line x1="582" y1="130" x2="718" y2="185" stroke="#f59e0b" stroke-width="1" stroke-dasharray="4,3" opacity="0.5"/>
+  <text x="450" y="393" text-anchor="middle" font-size="12" font-family="monospace" fill="#f59e0b" opacity="0.6" letter-spacing="4">WEB SERVERS — STORING AND DELIVERING WEB CONTENT</text>
+</svg>

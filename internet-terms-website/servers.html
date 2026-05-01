@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Servers — Internet Terminology</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav id="main-nav"></nav>
+
+  <div class="hero">
+    <div class="term-label">04 / 16</div>
+    <h1><span>Web Servers</span></h1>
+    <p class="subtitle">Computers that deliver web content to clients</p>
+  </div>
+
+  <div class="content">
+    <img src="images/servers.svg" alt="servers diagram" class="term-image" />
+
+    <section><h2>Definition</h2>
+<p>A <strong>web server</strong> is a computer system that stores, processes, and serves web content (HTML pages, images, videos, etc.) to clients — typically <a href="browsers.html">web browsers</a> — over <a href="http.html">HTTP</a> or HTTPS.</p>
+<p>The term "web server" can refer to both the hardware (the physical machine) and the software (the program managing HTTP requests).</p>
+<div class="highlight-box">The world's first web server was Tim Berners-Lee's NeXT computer at CERN, switched on in 1990.</div>
+</section>
+<section><h2>How Web Servers Work</h2>
+<ol>
+  <li>A client (browser) sends an <a href="http.html">HTTP</a> request for a resource.</li>
+  <li>The server locates the requested file or generates a dynamic response.</li>
+  <li>The server returns the response with an HTTP status code (e.g., 200 OK).</li>
+  <li>The browser receives and renders the content.</li>
+</ol>
+</section>
+<section><h2>Popular Web Server Software</h2>
+<div class="fact-grid">
+  <div class="fact-card"><div class="label">MOST USED</div><div class="value">Apache HTTP Server (~31%)</div></div>
+  <div class="fact-card"><div class="label">FASTEST</div><div class="value">NGINX (~34%)</div></div>
+  <div class="fact-card"><div class="label">MICROSOFT</div><div class="value">IIS (Internet Information Services)</div></div>
+  <div class="fact-card"><div class="label">MODERN</div><div class="value">Caddy, LiteSpeed</div></div>
+</div>
+</section>
+<section><h2>Types of Web Servers</h2>
+<ul>
+  <li><strong>Static web servers</strong>: Deliver pre-built HTML files as-is.</li>
+  <li><strong>Dynamic web servers</strong>: Generate pages on-the-fly using server-side scripts (PHP, Python, Node.js).</li>
+  <li><strong>Proxy servers</strong>: Act as intermediaries between clients and other servers.</li>
+</ul>
+<p>Web servers are central to <a href="multitier.html">multitier architecture</a>, typically sitting in the presentation tier.</p>
+</section>
+
+
+    <div class="related-terms"><h2>Explore All Terms</h2><div class="terms-grid"><a href="www.html">World Wide Web</a><a href="tcpip.html">TCP/IP</a><a href="browsers.html">Web Browsers</a><a href="url.html">URLs</a><a href="dns.html">DNS</a><a href="http.html">HTTP</a><a href="intranet.html">Intranet</a><a href="extranet.html">Extranet</a><a href="multitier.html">Multitier Architecture</a><a href="ftp.html">FTP</a><a href="html.html">HTML</a><a href="web1.html">Web 1.0</a><a href="web2.html">Web 2.0</a><a href="web3.html">Web 3.0</a><a href="web4.html">Web 4.0</a></div></div>
+  </div>
+
+  <footer>STRATHMORE UNIVERSITY &mdash; ICS2 ASSIGNMENT &mdash; INTERNET TERMINOLOGY</footer>
+
+  <script src="nav.js"></script>
+  <script>buildNav('servers.html');</script>
+</body>
+</html>
