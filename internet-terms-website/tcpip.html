@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TCP/IP — Internet Terminology</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav id="main-nav"></nav>
+
+  <div class="hero">
+    <div class="term-label">02 / 16</div>
+    <h1><span>TCP/IP</span></h1>
+    <p class="subtitle">Transmission Control Protocol / Internet Protocol</p>
+  </div>
+
+  <div class="content">
+    <img src="images/tcpip.svg" alt="tcpip diagram" class="term-image" />
+
+    <section><h2>Definition</h2>
+<p><strong>TCP/IP</strong> stands for <strong>Transmission Control Protocol / Internet Protocol</strong>. It is the suite of communication protocols used to interconnect network devices on the Internet and most computer networks.</p>
+<p>Developed in the 1970s by Vint Cerf and Bob Kahn, TCP/IP defines how data is packaged, addressed, transmitted, routed, and received between computers.</p>
+<div class="highlight-box">TCP/IP is the backbone of the Internet — every device connected to the Internet communicates using this protocol suite.</div>
+</section>
+<section><h2>The Two Core Protocols</h2>
+<div class="fact-grid">
+  <div class="fact-card"><div class="label">TCP</div><div class="value">Ensures reliable, ordered delivery of data packets</div></div>
+  <div class="fact-card"><div class="label">IP</div><div class="value">Handles addressing and routing of packets</div></div>
+</div>
+<p><strong>IP (Internet Protocol)</strong> breaks data into packets and routes each packet to the correct destination using IP addresses. <strong>TCP (Transmission Control Protocol)</strong> ensures all packets arrive intact and in order, requesting retransmission of any lost packets.</p>
+</section>
+<section><h2>TCP/IP Model Layers</h2>
+<ol>
+  <li><strong>Application Layer</strong> — User-facing protocols like <a href="http.html">HTTP</a>, <a href="ftp.html">FTP</a>, DNS.</li>
+  <li><strong>Transport Layer</strong> — TCP and UDP manage data delivery.</li>
+  <li><strong>Internet Layer</strong> — IP addressing and packet routing.</li>
+  <li><strong>Network Access Layer</strong> — Physical transmission of data.</li>
+</ol>
+</section>
+<section><h2>IP Addressing</h2>
+<p>Every device on the Internet has a unique <strong>IP address</strong>:</p>
+<ul>
+  <li><strong>IPv4</strong>: 32-bit address, e.g. 192.168.1.1 (about 4.3 billion addresses).</li>
+  <li><strong>IPv6</strong>: 128-bit address, e.g. 2001:db8::1 (340 undecillion addresses).</li>
+</ul>
+<p>The <a href="dns.html">Domain Name System (DNS)</a> translates human-readable domain names into IP addresses.</p>
+</section>
+
+
+    <div class="related-terms"><h2>Explore All Terms</h2><div class="terms-grid"><a href="www.html">World Wide Web</a><a href="browsers.html">Web Browsers</a><a href="servers.html">Web Servers</a><a href="url.html">URLs</a><a href="dns.html">DNS</a><a href="http.html">HTTP</a><a href="intranet.html">Intranet</a><a href="extranet.html">Extranet</a><a href="multitier.html">Multitier Architecture</a><a href="ftp.html">FTP</a><a href="html.html">HTML</a><a href="web1.html">Web 1.0</a><a href="web2.html">Web 2.0</a><a href="web3.html">Web 3.0</a><a href="web4.html">Web 4.0</a></div></div>
+  </div>
+
+  <footer>STRATHMORE UNIVERSITY &mdash; ICS2 ASSIGNMENT &mdash; INTERNET TERMINOLOGY</footer>
+
+  <script src="nav.js"></script>
+  <script>buildNav('tcpip.html');</script>
+</body>
+</html>

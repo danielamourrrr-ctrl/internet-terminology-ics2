@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs><linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#071a07"/><stop offset="100%" stop-color="#020d02"/></linearGradient></defs>
+  <rect width="900" height="400" fill="url(#bg2)"/>
+  <!-- 4 layer boxes -->
+  <rect x="100" y="40" width="700" height="65" rx="6" fill="#0a2a0a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="450" y="67" text-anchor="middle" font-size="14" font-family="monospace" fill="#10b981" font-weight="bold">APPLICATION LAYER</text>
+  <text x="450" y="88" text-anchor="middle" font-size="11" font-family="monospace" fill="#6b8a6b">HTTP · FTP · DNS · SMTP · SSH</text>
+  <rect x="100" y="125" width="700" height="65" rx="6" fill="#0a2a0a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="450" y="152" text-anchor="middle" font-size="14" font-family="monospace" fill="#10b981" font-weight="bold">TRANSPORT LAYER</text>
+  <text x="450" y="173" text-anchor="middle" font-size="11" font-family="monospace" fill="#6b8a6b">TCP (reliable) · UDP (fast)</text>
+  <rect x="100" y="210" width="700" height="65" rx="6" fill="#0a2a0a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="450" y="237" text-anchor="middle" font-size="14" font-family="monospace" fill="#10b981" font-weight="bold">INTERNET LAYER</text>
+  <text x="450" y="258" text-anchor="middle" font-size="11" font-family="monospace" fill="#6b8a6b">IP · ICMP · ARP — Routing &amp; Addressing</text>
+  <rect x="100" y="295" width="700" height="65" rx="6" fill="#0a2a0a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="450" y="322" text-anchor="middle" font-size="14" font-family="monospace" fill="#10b981" font-weight="bold">NETWORK ACCESS LAYER</text>
+  <text x="450" y="343" text-anchor="middle" font-size="11" font-family="monospace" fill="#6b8a6b">Ethernet · Wi-Fi · Physical cables</text>
+  <!-- Arrows between layers -->
+  <line x1="450" y1="105" x2="450" y2="125" stroke="#10b981" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="450" y1="190" x2="450" y2="210" stroke="#10b981" stroke-width="2"/>
+  <line x1="450" y1="275" x2="450" y2="295" stroke="#10b981" stroke-width="2"/>
+  <text x="450" y="393" text-anchor="middle" font-size="12" font-family="monospace" fill="#10b981" opacity="0.6" letter-spacing="4">TCP/IP — THE INTERNET PROTOCOL SUITE</text>
+</svg>
